@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Librarians</title>
+</head>
+<body>
+
+<h2>Registered Librarians</h2>
+
+<table border="1" cellpadding="8">
+
+<tr>
+    <th>ID</th>
+    <th>Username</th>
+</tr>
+
+{% for librarian in librarians %}
+
+<tr>
+    <td>{{ librarian[0] }}</td>
+    <td>{{ librarian[1] }}</td>
+</tr>
+
+{% endfor %}
+
+</table>
+
+<br>
+
+<a href="/admin">Back to Dashboard</a>
+
+</body>
+</html>

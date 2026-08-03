@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Librarian Dashboard</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body class="librarian-body">
+
+<div class="librarian-dashboard">
+
+<h1>Welcome {{ username }}</h1>
+
+<h2>Librarian Dashboard</h2>
+
+<hr>
+
+<div class="librarian-cards">
+
+    <div class="librarian-card">
+        <h3>📚 Add Book</h3>
+        <a href="/add_book" class="btn">Open</a>
+    </div>
+
+    <div class="librarian-card">
+        <h3>📖 View Books</h3>
+        <a href="/books" class="btn">Open</a>
+    </div>
+
+    <div class="librarian-card">
+        <h3>📋 Issued Books</h3>
+        <a href="/issued_books" class="btn">Open</a>
+    </div>
+
+</div>
+
+<br><br>
+
+<div style="text-align:center;">
+    <a href="/logout" class="btn logout">Logout</a>
+</div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body class="admin-body">
+
+<div class="dashboard">
+
+<h1>Welcome {{ username }}</h1>
+
+<h2>Admin Dashboard</h2>
+
+<hr>
+<h3>Library Statistics</h3>
+
+<div class="cards">
+
+    <div class="card">
+        <h4>👨 Total Students</h4>
+        <p>{{ total_students }}</p>
+    </div>
+
+    <div class="card">
+        <h4>👩‍🏫 Total Librarians</h4>
+        <p>{{ total_librarians }}</p>
+    </div>
+
+    <div class="card">
+        <h4>📚 Total Books</h4>
+        <p>{{ total_books }}</p>
+    </div>
+
+    <div class="card">
+        <h4>📖 Books Issued</h4>
+        <p>{{ books_issued }}</p>
+    </div>
+
+    <div class="card">
+        <h4>✅ Books Returned</h4>
+        <p>{{ books_returned }}</p>
+    </div>
+
+</div>
+<div class="buttons">
+
+<a class="btn" href="/students">👨 View Students</a>
+
+<a class="btn" href="/librarians">👩‍🏫 View Librarians</a>
+
+<a class="btn logout" href="/logout">🚪 Logout</a>
+
+</div>

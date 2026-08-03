@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fine Details</title>
+</head>
+<body>
+
+<h2>Fine Details</h2>
+
+<h3>Student: {{ username }}</h3>
+
+<table border="1" cellpadding="8">
+
+<tr>
+    <th>Book Title</th>
+    <th>Due Date</th>
+    <th>Return Date</th>
+    <th>Fine</th>
+    <th>Payment Status</th>
+    <th>Action</th>
+</tr>
+
+{% for fine in fines %}
+
+<tr>
+
+<td>{{ fine[1] }}</td>
+
+<td>{{ fine[2] }}</td>
+
+<td>
+{% if fine[3] %}
+{{ fine[3] }}
+{% else %}
+Not Returned
+{% endif %}
+</td>
+
+<td>₹{{ fine[4] }}</td>
+
+<td>{{ fine[5] }}</td>
+
+<td>
+{% if fine[4] == 0 %}
+    No Payment Required
+{% elif fine[5] == "Unpaid" %}
+    <a href="/payment/{{ fine[0] }}">💳 Pay Now</a>
+{% else %}
+    ✅ Paid
+{% endif %}
+</td>
+
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+<br>
+
+<h3>Total Pending Fine : ₹{{ total_fine }}</h3>
+
+<br>
+
+<a href="/student">Back to Dashboard</a>
+
+</body>
+</html>

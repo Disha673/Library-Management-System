@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Issued Books</title>
+</head>
+<body>
+
+<h2>Issued Books</h2>
+
+<table border="1" cellpadding="8">
+
+<tr>
+    <th>Issue ID</th>
+    <th>Student</th>
+    <th>Book</th>
+    <th>Issue Date</th>
+    <th>Due Date</th>
+    <th>Status</th>
+    <th>Action</th>
+</tr>
+
+{% for book in issued_books %}
+
+<tr>
+
+<td>{{ book[0] }}</td>
+<td>{{ book[1] }}</td>
+<td>{{ book[2] }}</td>
+<td>{{ book[3] }}</td>
+<td>{{ book[4] }}</td>
+<td>{{ book[5] }}</td>
+
+<td>
+    {% if book[5] == "Issued" %}
+        <a href="/return_book/{{ book[0] }}">Return</a>
+    {% else %}
+        Returned
+    {% endif %}
+</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+<br>
+
+<a href="/librarian">Back to Dashboard</a>
+
+</body>
+</html>

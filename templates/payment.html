@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pay Fine</title>
+</head>
+<body>
+
+<h2>Library Fine Payment</h2>
+
+<p><b>Book:</b> {{ title }}</p>
+
+<p><b>Fine Amount:</b> ₹{{ fine }}</p>
+
+<form method="POST">
+
+<label>Select Payment Method</label>
+
+<br><br>
+
+<input type="radio" name="method" value="UPI" required> UPI
+
+<br>
+
+<input type="radio" name="method" value="Debit Card"> Debit Card
+
+<br>
+
+<input type="radio" name="method" value="Credit Card"> Credit Card
+
+<br>
+
+<input type="radio" name="method" value="Net Banking"> Net Banking
+
+<br><br>
+
+<button type="submit">
+Pay ₹{{ fine }}
+</button>
+
+</form>
+
+</body>
+</html>

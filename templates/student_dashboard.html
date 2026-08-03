@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Dashboard</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body class="student-body">
+
+<div class="student-dashboard">
+
+<h1>Welcome {{ username }}</h1>
+
+<h2>Student Dashboard</h2>
+
+<hr>
+
+<div class="cards">
+
+    <div class="card">
+        <h4>📚 Search Books</h4>
+        <a class="btn" href="/books">Open</a>
+    </div>
+
+    <div class="card">
+        <h4>📖 My Books</h4>
+        <a class="btn" href="/my_books">Open</a>
+    </div>
+
+    <div class="card">
+        <h4>💰 Fine Details</h4>
+        <a class="btn" href="/fine_details">Open</a>
+    </div>
+
+</div>
+
+<br><br>
+
+<div class="buttons">
+
+<a class="btn logout" href="/logout">Logout</a>
+
+</div>
+
+</div>
+
+</body>
+</html>

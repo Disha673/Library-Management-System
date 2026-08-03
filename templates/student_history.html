@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student History</title>
+</head>
+<body>
+
+<h2>Borrowing History</h2>
+
+<h3>Student : {{ student }}</h3>
+
+<table border="1" cellpadding="8">
+
+<tr>
+    <th>Book</th>
+    <th>Issue Date</th>
+    <th>Due Date</th>
+    <th>Return Date</th>
+    <th>Status</th>
+</tr>
+
+{% for book in history %}
+
+<tr>
+    <td>{{ book[0] }}</td>
+    <td>{{ book[1] }}</td>
+    <td>{{ book[2] }}</td>
+    <td>
+        {% if book[3] %}
+            {{ book[3] }}
+        {% else %}
+            Not Returned
+        {% endif %}
+    </td>
+    <td>{{ book[4] }}</td>
+</tr>
+
+{% endfor %}
+
+</table>
+
+<br>
+
+<a href="/students">Back</a>
+
+</body>
+</html>

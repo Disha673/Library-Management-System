@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Books</title>
+</head>
+<body>
+
+<h1>My Issued Books</h1>
+
+<table border="1" cellpadding="8">
+
+<tr>
+    <th>Issue ID</th>
+    <th>Book Title</th>
+    <th>Issue Date</th>
+    <th>Due Date</th>
+    <th>Return Date</th>
+    <th>Status</th>
+    <th>Fine (₹)</th>
+</tr>
+
+{% for book in books %}
+<tr>
+    <td>{{ book[0] }}</td>
+    <td>{{ book[1] }}</td>
+    <td>{{ book[2] }}</td>
+    <td>{{ book[3] }}</td>
+    <td>
+        {% if book[4] %}
+            {{ book[4] }}
+        {% else %}
+            Not Returned
+        {% endif %}
+    </td>
+    <td>{{ book[5] }}</td>
+    <td>₹{{ book[6] }}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+<br>
+
+<a href="/student">⬅ Back to Dashboard</a>
+
+</body>
+</html>

@@ -1,0 +1,353 @@
+body{
+    margin:0;
+    padding:0;
+    font-family:Arial,sans-serif;
+    background:#f4f4f4;
+}
+
+.login-box{
+
+width:350px;
+
+margin:80px auto;
+
+background:white;
+
+padding:30px;
+
+border-radius:10px;
+
+box-shadow:0 0 10px gray;
+
+}
+
+input{
+
+width:100%;
+
+padding:10px;
+
+margin:10px 0;
+
+}
+
+button{
+
+width:100%;
+
+padding:10px;
+
+background:#007BFF;
+
+color:white;
+
+border:none;
+
+cursor:pointer;
+
+}
+
+.admin-body{
+    margin:0;
+    padding:0;
+    font-family:Arial, sans-serif;
+
+    background-image:url("../images/library_bg.jpg");
+    background-size:cover;
+    background-repeat:no-repeat;
+    background-position:center;
+    background-attachment:fixed;
+}
+
+.dashboard{
+    width:90%;
+    margin:50px auto;
+    padding:40px;
+
+    background: rgba(255,255,255,0.25);
+
+    border:1px solid rgba(255,255,255,0.4);
+
+    border-radius:20px;
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    box-shadow:0 8px 30px rgba(0,0,0,0.25);
+}
+.cards{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+    margin-top:30px;
+}
+
+.card{
+    width:220px;
+    background:#87CEEB;      /* Sky Blue */
+    color:white;
+    border-radius:15px;
+    padding:25px;
+    text-align:center;
+    box-shadow:0px 8px 20px rgba(0,0,0,0.25);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    background:#5BBCEB;
+}
+
+.card h4{
+    margin-bottom:15px;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.card p{
+    font-size:36px;
+    font-weight:bold;
+    margin:0;
+}
+.buttons{
+    text-align:center;
+    margin-top:40px;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 28px;
+    margin:10px;
+    background:#4FC3F7;
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    font-weight:bold;
+    border-radius:8px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#29B6F6;
+}
+
+.logout{
+    background:#ef5350;
+}
+
+.logout:hover{
+    background:#e53935;
+}
+.student-body{
+    background-image: url("../images/student_bg.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+.student-dashboard{
+    width:90%;
+    margin:50px auto;
+    padding:40px;
+
+    background: rgba(255,255,255,0.25);
+
+    border:1px solid rgba(255,255,255,0.4);
+
+    border-radius:20px;
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    box-shadow:0 8px 30px rgba(0,0,0,0.25);
+}
+.librarian-body{
+    margin:0;
+    padding:0;
+    font-family:Arial, sans-serif;
+
+    background-image:url("../images/librarian_bg.jpg");
+    background-size:cover;
+    background-repeat:no-repeat;
+    background-position:center;
+    background-attachment:fixed;
+}
+
+.librarian-dashboard{
+    width:90%;
+    margin:50px auto;
+    padding:40px;
+
+    background:rgba(255,255,255,0.25);
+
+    border-radius:20px;
+
+    backdrop-filter:blur(12px);
+    -webkit-backdrop-filter:blur(12px);
+
+    border:1px solid rgba(255,255,255,0.4);
+
+    box-shadow:0 8px 30px rgba(0,0,0,0.25);
+}
+.librarian-cards{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:30px;
+    margin-top:40px;
+}
+
+.librarian-card{
+    width:240px;
+    background:#87CEEB;
+    border-radius:15px;
+    padding:30px;
+    text-align:center;
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.25);
+
+    transition:.3s;
+}
+
+.librarian-card:hover{
+    transform:translateY(-8px);
+    background:#5BBCEB;
+}
+
+.librarian-card h3{
+    color:white;
+    margin-bottom:25px;
+}
+
+.librarian-card a{
+    display:inline-block;
+    background:#29B6F6;
+    color:white;
+    text-decoration:none;
+    padding:12px 30px;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+.librarian-card a:hover{
+    background:#0288D1;
+}
+/* Login Background */
+
+.login-body{
+    margin:0;
+    padding:0;
+
+    font-family:Arial,sans-serif;
+
+    background-image:url("../images/login_bg.jpg");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    min-height:100vh;
+}
+
+/* Glass Login Box */
+
+.login-box{
+
+    width:380px;
+
+    padding:35px;
+
+    background:rgba(255,255,255,0.20);
+
+    backdrop-filter:blur(12px);
+    -webkit-backdrop-filter:blur(12px);
+
+    border-radius:20px;
+
+    border:1px solid rgba(255,255,255,.4);
+
+    box-shadow:0 8px 30px rgba(0,0,0,.3);
+
+    text-align:center;
+}
+
+.login-box h1{
+    color:white;
+    margin-bottom:25px;
+}
+
+.login-box input{
+
+    width:100%;
+
+    padding:12px;
+
+    margin:12px 0;
+
+    border:none;
+
+    border-radius:8px;
+
+    font-size:16px;
+
+    box-sizing:border-box;
+}
+
+.login-box button{
+
+    width:100%;
+
+    padding:12px;
+
+    border:none;
+
+    border-radius:8px;
+
+    background:#4FC3F7;
+
+    color:white;
+
+    font-size:17px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.login-box button:hover{
+
+    background:#29B6F6;
+}
+
+.login-box a{
+
+    color:white;
+
+    text-decoration:none;
+
+    font-weight:bold;
+}
+.system-title {
+    color: #010000;   /* Change heading color here */
+    font-size: 36px;
+    text-align: center;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+
+.tagline {
+    color: #0c0505;   /* Tagline color */
+    font-size: 17px;
+    text-align: center;
+    margin-bottom: 15px;
+}
